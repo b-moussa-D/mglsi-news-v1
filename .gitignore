@@ -1,0 +1,15 @@
+# Dépendances / build
+/vendor/
+node_modules/
+
+# Config locale sensible (si tu externalises les identifiants plus tard)
+config.local.php
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
